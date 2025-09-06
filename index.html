@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2 Fast 2 Furious — Movie Review</title>
+  <meta name="description" content="A simple, one-page review site for the movie 2 Fast 2 Furious (2003)." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">2 Fast 2 Furious</h1>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="tag">Movie Review</p>
+        <h2 class="hero-title">“You ready for this?”</h2>
+        <p class="hero-sub">Neon nights, nitrous hits, and Miami heat — a quick read on the second ride in the franchise.</p>
+        <a class="btn" href="#review">Read the review</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container content">
+    <!-- Rating summary -->
+    <section class="card rating" aria-labelledby="rating-title">
+      <h3 id="rating-title">Quick Rating</h3>
+      <div class="stars" aria-label="Rating: 3.5 out of 5">
+       
+      <p class="rating-note"><strong>3.5/5</strong></p>
+
+
+    <!-- Review -->
+    <section id="review" class="card">
+      <h3>Review</h3>
+      <p>
+        This sequel leans hard into spectacle — and honestly, it works. The plot is straightforward, the dialogue is punchy,
+        and the chemistry between Paul Walker and Tyrese Gibson carries the film. John Singleton’s direction embraces glossy visuals:
+        candy-colored cars, sweeping drifts, and NOS-boosted sprints that still feel energetic.
+      </p>
+      <p>
+        Where it stumbles is depth: the stakes are light and the villain thin. But judged as a summer thrill ride, it delivers.
+        The set pieces remain playful and creative, and the soundtrack keeps the pulse up. If you’re here for character drama,
+        you’ll want more; if you’re here for speed and style, you’ll leave grinning.
+      </p>
+
+    </section>
+
+    <!-- Cast -->
+    <section id="cast" class="card">
+      <h3>Main Cast</h3>
+      <div class="grid grid-2">
+        <div>
+          <ul class="list">
+            <li><strong>Paul Walker</strong> — Brian O’Conner</li>
+            <li><strong>Tyrese Gibson</strong> — Roman Pearce</li>
+            <li><strong>Eva Mendes</strong> — Monica Fuentes</li>
+          </ul>
+        </div>
+        <div>
+          <ul class="list">
+            <li><strong>Cole Hauser</strong> — Carter Verone</li>
+            <li><strong>Ludacris</strong> — Tej Parker</li>
+            <li><strong>Devon Aoki</strong> — Suki</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Details -->
+    <section id="details" class="card">
+      <h3>Details</h3>
+      <dl class="info">
+        <div><dt>Release</dt><dd>2003</dd></div>
+        <div><dt>Director</dt><dd>John Singleton</dd></div>
+        <div><dt>Genre</dt><dd>Action, Crime, Thriller</dd></div>
+        <div><dt>Runtime</dt><dd>1h 47m</dd></div>
+        <div><dt>Rated</dt><dd>PG-13</dd></div>
+      </dl>
+    </section>
+
+    <!-- Tiny comment box (non-functional) -->
+    <section class="card">
+      <h3>Leave a quick thought</h3>
+      <form class="mini-form" onsubmit="return false" aria-describedby="note">
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Your name" />
+        <label for="comment">Comment</label>
+        <textarea id="comment" rows="4" placeholder="What did you think?"></textarea>
+        <button class="btn" type="submit" aria-describedby="note">Post (demo)</button>
+        <p id="note" class="muted">This is a static demo form — no data is saved.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Fan-made review page for educational/demo purposes.</p>
+    </div>
+  </footer>
+</body>
+</html>
